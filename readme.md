@@ -1533,6 +1533,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Minimalist MIT-licensed Kanban board backed by PHP and optional SQLite, featuring automation rules and a JSON-RPC API.
   *Website: [kanboard.org](https://kanboard.org/) · GitHub: [kanboard/kanboard](https://github.com/kanboard/kanboard)*
 
+- **Crew Lookahead**
+  Check when one crew and one machine can stay for an entire job across a 14-day schedule with two crews and two machines. The free checker suggests dates, and a separate $59 offline planner searches 12 weeks by skill and saves schedules locally.
+  *Website: [recruiting-workload-planner-rony.distractedhero.chatgpt.site](https://recruiting-workload-planner-rony.distractedhero.chatgpt.site/crew-scheduling-software)*
+
 ## Cost Estimation & Quantity Takeoff
 
 - **BidWright**
