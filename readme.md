@@ -273,6 +273,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   iPhone app that scans rooms with the LiDAR sensor and turns them into floor plans with approximate dimensions, without an account. Scanning and single-room PDFs are free, while DXF and IFC4 export are one-time purchases.
   *Website: [floorprint.pages.dev](https://floorprint.pages.dev/floorprint/en/)*
 
+- **arQd Render**
+  Web service that renders IFC, DXF, 3DS or FBX building models into walkthrough videos, with sample frames approved before the final render. Commercial: free watermarked 10-second tests, paid 30-second videos. (Suggested section: ArchViz & Rendering.).
+  *Website: [arqd.cl](https://www.arqd.cl/en/render/)*
+
 ## CAD (Computer-Aided Design)
 
 - **FreeCAD**
