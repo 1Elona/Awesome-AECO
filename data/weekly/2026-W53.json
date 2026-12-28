@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W53",
- "generated_at": "2026-12-28T11:27:56Z",
+ "generated_at": "2026-12-28T12:23:12Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -198,7 +198,7 @@
   "autocad-mcp": {
    "name": "AutoCAD MCP",
    "category": "AI & Automation for AECO",
-   "stars": 740,
+   "stars": 742,
    "archived": false
   },
   "aware": {
@@ -390,19 +390,19 @@
   "blender-mcp": {
    "name": "Blender MCP",
    "category": "ArchViz & Rendering",
-   "stars": 42043,
+   "stars": 42055,
    "archived": false
   },
   "blender-skills": {
    "name": "Blender Skills",
    "category": "ArchViz & Rendering",
-   "stars": 7943,
+   "stars": 7948,
    "archived": false
   },
   "blendergis": {
    "name": "BlenderGIS",
    "category": "GIS & Mapping",
-   "stars": 9992,
+   "stars": 9993,
    "archived": false
   },
   "blendluxcore": {
@@ -450,7 +450,7 @@
   "build123d": {
    "name": "build123d",
    "category": "Parametric & Computational Design",
-   "stars": 4347,
+   "stars": 4349,
    "archived": false
   },
   "buildingsmart-certification-datasets": {
@@ -492,7 +492,7 @@
   "cadam": {
    "name": "CADAM",
    "category": "Generative Design",
-   "stars": 5558,
+   "stars": 5559,
    "archived": false
   },
   "cadground": {
@@ -576,7 +576,7 @@
   "cloudcompare": {
    "name": "CloudCompare",
    "category": "GIS & Mapping",
-   "stars": 4965,
+   "stars": 4964,
    "archived": false
   },
   "code-aster": {
@@ -888,7 +888,7 @@
   "energyplus": {
    "name": "EnergyPlus",
    "category": "Simulation & Analysis",
-   "stars": 1658,
+   "stars": 1659,
    "archived": false
   },
   "energyplus-mcp": {
@@ -942,7 +942,7 @@
   "erpnext": {
    "name": "ERPNext",
    "category": "Open-Source ERP & Business Operations",
-   "stars": 42567,
+   "stars": 42569,
    "archived": false
   },
   "estimatorsuite": {
@@ -1026,13 +1026,13 @@
   "freecad": {
    "name": "FreeCAD",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 37078,
+   "stars": 37081,
    "archived": false
   },
   "freecad-ai": {
    "name": "FreeCAD AI",
    "category": "AI & Automation for AECO",
-   "stars": 681,
+   "stars": 682,
    "archived": false
   },
   "freecad-mcp": {
@@ -1194,7 +1194,13 @@
   "home-assistant": {
    "name": "Home Assistant",
    "category": "IoT & Smart Buildings",
-   "stars": 93375,
+   "stars": 93378,
+   "archived": false
+  },
+  "homecostcalcpro": {
+   "name": "HomeCostCalcPro",
+   "category": "Cost Estimation & Quantity Takeoff",
+   "stars": null,
    "archived": false
   },
   "honeybee-energy": {
@@ -1446,7 +1452,7 @@
   "jscad": {
    "name": "JSCAD",
    "category": "Parametric & Computational Design",
-   "stars": 3301,
+   "stars": 3302,
    "archived": false
   },
   "kanboard": {
@@ -1518,7 +1524,7 @@
   "libredwg": {
    "name": "LibreDWG",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 1745,
+   "stars": 1744,
    "archived": false
   },
   "libreplan": {
@@ -1620,13 +1626,13 @@
   "mint-free-3d-models": {
    "name": "Mint Free 3D Models",
    "category": "Sample Models & Datasets",
-   "stars": 14,
+   "stars": 15,
    "archived": false
   },
   "mlightcad-cad-viewer": {
    "name": "mlightcad CAD Viewer",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 1389,
+   "stars": 1390,
    "archived": false
   },
   "model-mcp": {
@@ -1722,7 +1728,7 @@
   "open-cad-studio": {
    "name": "Open CAD Studio",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 4809,
+   "stars": 4810,
    "archived": false
   },
   "open-calc-studio": {
@@ -1932,7 +1938,7 @@
   "pascal-editor": {
    "name": "Pascal Editor",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 27000,
+   "stars": 27002,
    "archived": false
   },
   "pdal": {
@@ -2286,7 +2292,7 @@
   "ros2-control": {
    "name": "ros2_control",
    "category": "Construction Automation & Robotics",
-   "stars": 1107,
+   "stars": 1108,
    "archived": false
   },
   "rst": {
@@ -2316,7 +2322,7 @@
   "sam-scheduler": {
    "name": "SAM Scheduler",
    "category": "Project Management & Scheduling",
-   "stars": 10,
+   "stars": 11,
    "archived": false
   },
   "sand3d-cad": {
