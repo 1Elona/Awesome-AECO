@@ -463,6 +463,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Desktop CAD for Windows and Linux aimed at self-employed builders and installers, with 2D and 3D floor plans, DXF import, and PDF and DXF export. Commercial one-time licence with a 14-day trial; files stay on the user's computer.
   *Website: [diazatlas.com](https://diazatlas.com/)*
 
+- **Thermal Engineering MCP Server**
+  This MIT-licensed project compares flange drilling patterns and exports R12 DXF geometry and bolt-hole coordinates for mechanical retrofit surveys. Its companion browser workbench helps HVAC teams record casing dimensions and pipe offsets for replacement coils when original drawings are missing.
+  *Website: [wxjnhr.com](https://www.wxjnhr.com/en/flange-match-dxf.html) · GitHub: [ltt2003m-hash/thermal-engineering-mcp](https://github.com/ltt2003m-hash/thermal-engineering-mcp)*
+
 - **dxf-check**
   Checks 2D DXF drawings of sheet-metal parts, such as steel connection plates and brackets, before laser or CNC cutting: open outlines, lines drawn twice, holes too small for the sheet, narrow webs and dimensions that don't match the drawn length. Runs in the browser without uploading the file, as a Python command and as an MCP server.
   *Website: [tunasahin.com](https://tunasahin.com/projects/dxf-check/) · GitHub: [tunassahin/dxf-check](https://github.com/tunassahin/dxf-check)*
