@@ -771,6 +771,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Python library and CLI for clause-cited Eurocode structural and geotechnical verification (EN 1990, 1992, 1993, 1995, 1997, 1998) with National Annex presets and HTML/SVG calculation reports.
   *GitHub: [arbersofta2-debug/ecverify](https://github.com/arbersofta2-debug/ecverify)*
 
+- **energie-batiment-fr**
+  Python library and MCP server covering French building regulations: décret tertiaire, décret BACS, CEE déstratification (BAT-TH-142), DPE location and regulatory deadlines (MIT). Useful for French compliance energy workflows and for AI agents that need to run these calculations.
+  *GitHub: [joseph262626/energie-batiment-fr](https://github.com/joseph262626/energie-batiment-fr)*
+
 ## Energy & Sustainability
 
 - **Calc**
