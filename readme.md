@@ -1747,6 +1747,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Residential contractors can turn a site message into a line-item estimate using their own rates, then carry the work through to a PDF invoice and payment receipt.
   *Website: [invoicevan.com](https://invoicevan.com)*
 
+- **HomeCostCalcPro**
+  Free website with 24 calculators for estimating home building, renovation, and repair costs.
+  *Website: [homecostcalcpro.com](https://homecostcalcpro.com)*
+
 ## Open-Source ERP & Business Operations
 
 - **ERPNext**
