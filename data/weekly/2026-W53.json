@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W53",
- "generated_at": "2026-12-28T11:25:27Z",
+ "generated_at": "2026-12-28T11:27:56Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -390,13 +390,13 @@
   "blender-mcp": {
    "name": "Blender MCP",
    "category": "ArchViz & Rendering",
-   "stars": 42042,
+   "stars": 42043,
    "archived": false
   },
   "blender-skills": {
    "name": "Blender Skills",
    "category": "ArchViz & Rendering",
-   "stars": 7942,
+   "stars": 7943,
    "archived": false
   },
   "blendergis": {
@@ -990,6 +990,12 @@
   "floorplancad": {
    "name": "FloorPlanCAD",
    "category": "Sample Models & Datasets",
+   "stars": null,
+   "archived": false
+  },
+  "floorprint": {
+   "name": "Floorprint",
+   "category": "BIM (Building Information Modeling)",
    "stars": null,
    "archived": false
   },
@@ -1926,7 +1932,7 @@
   "pascal-editor": {
    "name": "Pascal Editor",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 26999,
+   "stars": 27000,
    "archived": false
   },
   "pdal": {
@@ -2544,6 +2550,12 @@
   "thepricechart-bls-ppi-state-dot-crosswalk": {
    "name": "ThePriceChart BLS PPI & State DOT Crosswalk",
    "category": "Sample Models & Datasets",
+   "stars": 0,
+   "archived": false
+  },
+  "thermal-engineering-mcp-server": {
+   "name": "Thermal Engineering MCP Server",
+   "category": "CAD (Computer-Aided Design)",
    "stars": 0,
    "archived": false
   },
