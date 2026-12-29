@@ -1227,6 +1227,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Read-only MCP server that analyses beams, calculates section properties and looks up structural design modules. Free to use without an account; the source is not published.
   *Website: [tensornodehq.com](https://tensornodehq.com/agents/)*
 
+- **Awesome AECO Python & Docker Template**
+  Production-ready Python 3.12+ GitHub template repository with pinned `uv.lock`, Astral multi-stage non-root Docker build, and optional extras for openBIM (`IfcOpenShell`), Primavera P6 (`PyP6Xer`), and MCP servers.
+  *GitHub: [awesome-aeco/awesome-aeco-template](https://github.com/awesome-aeco/awesome-aeco-template)*
+
 ## Digital Twins
 
 - **iTwin.js**
