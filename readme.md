@@ -1755,6 +1755,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free website with 24 calculators for estimating home building, renovation, and repair costs.
   *Website: [homecostcalcpro.com](https://homecostcalcpro.com)*
 
+- **WashCalculator – Pressure Washing Profitability Calculator**
+  Free browser-based calculator for exterior-cleaning contractors to estimate job costs, gross profit, margin, markup, break-even price and profit per person-hour using their own labour, material, travel and equipment costs. No account is required; calculations run in the browser.
+  *Website: [washcalculator.com](https://washcalculator.com/pressure-washing-profit-calculator/)*
+
 ## Open-Source ERP & Business Operations
 
 - **ERPNext**
