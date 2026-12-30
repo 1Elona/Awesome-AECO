@@ -479,6 +479,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free browser calculator for converting between architectural drawing scales and real dimensions. It accepts feet, inches and fractions, calculates print zoom and provides a printable check line to verify the scale of a plan.
   *Website: [scaleconverter.org](https://scaleconverter.org/architectural-scale-converter)*
 
+- **Xiaoer Omia**
+  Local Mac/Windows viewer for 2D DWG/DXF (layers, vector PDF), STEP, SKP, Rhino, GH, Blender & CDR without uploads; 5 shared pro files free, $19.90 once.
+  *Website: [xiaoeromia.com](https://xiaoeromia.com/dwg-viewer)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**
