@@ -51,12 +51,14 @@ body:
         - IoT & Smart Buildings
         - Facility & Asset Management
         - Generative Design
+        - ArchViz & Rendering
         - Construction Automation & Robotics
         - AI & Automation for AECO
         - Digital Twins
         - GIS & Mapping
         - Project Management & Scheduling
         - Cost Estimation & Quantity Takeoff
+        - Open-Source ERP & Business Operations
         - Sample Models & Datasets
     validations:
       required: true
