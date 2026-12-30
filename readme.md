@@ -475,6 +475,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Checks 2D DXF drawings of sheet-metal parts, such as steel connection plates and brackets, before laser or CNC cutting: open outlines, lines drawn twice, holes too small for the sheet, narrow webs and dimensions that don't match the drawn length. Runs in the browser without uploading the file, as a Python command and as an MCP server.
   *Website: [tunasahin.com](https://tunasahin.com/projects/dxf-check/) · GitHub: [tunassahin/dxf-check](https://github.com/tunassahin/dxf-check)*
 
+- **Scale Converter**
+  Free browser calculator for converting between architectural drawing scales and real dimensions. It accepts feet, inches and fractions, calculates print zoom and provides a printable check line to verify the scale of a plan.
+  *Website: [scaleconverter.org](https://scaleconverter.org/architectural-scale-converter)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**
