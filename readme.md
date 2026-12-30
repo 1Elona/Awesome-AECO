@@ -1585,6 +1585,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free browser tool that builds a weld log, visual (VT) and NDT reports, a repair list and a welder list from entered or pasted welds, and flags missing data, welder certificates not valid on the welding day and dates out of order before anyone signs. The data stays in the browser.
   *Website: [ultratechai.net](https://ultratechai.net/steelflow/weld-reports/)*
 
+- **Construction site templates**
+  Free CC BY 4.0 Excel templates for site work: daily report, variation order, handover and snag list, weekly crew timesheet by job, job cost tracker, and a solar panel and battery calculator for off-grid site cameras.
+  *GitHub: [OndrejKnedla/construction-site-templates](https://github.com/OndrejKnedla/construction-site-templates)*
+
 ## Cost Estimation & Quantity Takeoff
 
 - **BidWright**
