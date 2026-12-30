@@ -1031,6 +1031,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Redesigns a building exterior on its own photo with real manufacturer products, then prices it and documents it in a PDF album.
   *Website: [getfacade.ai](https://getfacade.ai/)*
 
+- **arQd Render**
+  Web service that renders IFC, DXF, 3DS or FBX building models into walkthrough videos, with sample frames approved before the final render. Commercial: free watermarked 10-second tests, paid 30-second videos.
+  *Website: [arqd.cl](https://www.arqd.cl/en/render/)*
+
 ## Construction Automation & Robotics
 
 - **ROS 2 (Robot Operating System)**
