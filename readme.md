@@ -471,6 +471,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Checks 2D DXF drawings of sheet-metal parts, such as steel connection plates and brackets, before laser or CNC cutting: open outlines, lines drawn twice, holes too small for the sheet, narrow webs and dimensions that don't match the drawn length. Runs in the browser without uploading the file, as a Python command and as an MCP server.
   *Website: [tunasahin.com](https://tunasahin.com/projects/dxf-check/) · GitHub: [tunassahin/dxf-check](https://github.com/tunassahin/dxf-check)*
 
+- **dxf-preflight**
+  This offline Python CLI checks ASCII DXF drawings for open contours and duplicate cuts before laser cutting, CNC routing or waterjet cutting.
+  *GitHub: [1Elona/dxf-preflight](https://github.com/1Elona/dxf-preflight)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**
